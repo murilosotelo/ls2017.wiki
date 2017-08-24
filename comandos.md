@@ -10,10 +10,10 @@
 
 **(c) Assumindo que todos os arquivos de teste possuem o sufixo Test.java, contar quantos desses arquivos estão presentes em um dado diretório.**
 
-**R:** find caminhododiretório/*Teste.java | wc -l
+**R:** find caminhododiretório/*Teste.java -type f | wc -l
 
 
 **(d) Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.**
 
-**R:** find *.java -exec grep -e main {} +
+**R:** find *.java -type f -exec grep -e main {} +
 
