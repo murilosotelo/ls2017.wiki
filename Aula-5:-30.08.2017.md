@@ -103,3 +103,14 @@ Serve para monitoria de aplicações distribuídas, uma vez que as equipes de de
 		* Elastic
 	* Tracing
 		* OpenTracing
+***
+
+_**Atividades supervisionadas (1 hora)**_
+
+A engenharia de software muitas vezes é classificada como apenas uma etapa do processo de desenvolvimento de software, onde entram as atividades de análise de requisitos, criação de modelos e diagramas, definição dos padrões de projetos a serem utilizados, entre outras.
+
+Entretanto como um engenheiro de software, espera-se um conhecimento muito mais horizontal e completo de todo esse processo, que estende-se desde infraestrutura (técnicos) até conhecimentos a respeito do negócio (práticos) sobre o qual o software estará agindo. E com isso, quanto mais recursos esse profissional tiver domínio para se apoiar, maior a sua chance de obter sucesso em sua jornada.
+
+Sabe-se que a área de atuação do engenheiro de software possui uma infinidade de possibilidades e subáreas, que por sua vez possuem uma quantidade imensurável de ferramentas, frameworks e APIs para o auxiliar, sendo assim, inviável que um profissional possua domínio sobre todas. Mas isso não impede que este profissional possa estar sempre se atualizando e adquirindo conhecimentos sobre as novas ferramentas, novas áreas, novos frameworks e entender seus propósitos e possibilidades.
+
+Eu, como engenheiro de software, tenho interesse em conhecer boa parte dos produtos e serviços contidos na figura apresentada no enunciado desta aula, pois em um projeto futuro, pode-se ser requerida uma nova solução para algum problema ou até como engenheiro de software, poderei evitar o surgimento de qualquer dificuldade por apenas sugerir a utilização de uma determinada ferramenta e apresentar seu funcionamento (mesmo que superficial) para que a equipe destinada à utilizá-la possa se aprofundar em suas possibilidades e fazer um melhor uso da mesma trazendo vantagens para toda a organização.
