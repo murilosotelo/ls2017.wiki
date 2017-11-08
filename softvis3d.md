@@ -8,7 +8,6 @@ Height = altura das construções (métrica fornecida pelo sonaqube)
 Scaling = tamanho dos edifícios (escala)  
 
 **(c) faça uma avaliação de um parágrafo sobre a ferramenta (você pode esclarecer porque considera a ferramenta útil ou não). Registre os resultados na wiki softvis3d.**  
-
 Ferramenta muito poderosa para o entendimento do projeto escolhido, realiza uma apresentação simples e completa dos pacotes e classes, porém requer experiência para utilização dessas informações.  
 Como a ferramenta realiza uma análise profunda dos componentes do software selecionado, é mais apropriada para análise de softwares médios/grandes e por equipes qualificadas para trabalhar os dados coletados.
 
